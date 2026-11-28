@@ -35,7 +35,7 @@ body { color: var(--cms-ink); font-family: Inter, "Segoe UI", sans-serif !import
   background: transparent !important;
   box-shadow: none !important;
 }
-input:not([type="checkbox"]), textarea, select {
+input:not([type="checkbox"]):not([aria-autocomplete="list"]), textarea, select {
   min-height: 46px !important;
   border: 1px solid var(--cms-line) !important;
   border-radius: 11px !important;
