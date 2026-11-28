@@ -95,7 +95,7 @@ collections:
             widget: list
             summary: '{{fields.title}} — {{fields.lead}}'
             collapsed: true
-            label_singular: Tambah destinasi
+            label_singular: destinasi
             hint: Pilih nama tempat, lalu ubah foto landing page atau galeri foto yang tampil saat pengunjung membuka halaman detail.
             fields:
               - { label: Nama tempat atau kafe, name: title, widget: string }
@@ -112,7 +112,7 @@ collections:
                 name: gallery
                 widget: list
                 required: false
-                label_singular: Tambah foto galeri
+                label_singular: foto galeri
                 hint: Tambahkan foto yang ingin dilihat pengunjung setelah membuka tempat ini. Anda bisa mengisi lebih dari satu foto.
                 fields:
                   - { label: Foto galeri, name: image, widget: image }
@@ -120,4 +120,5 @@ collections:
               - label: Tempat dan aktivitas (opsional)
                 name: items
                 widget: list
+                label_singular: aktivitas
                 field: { label: Tempat/aktivitas, name: item, widget: string }
