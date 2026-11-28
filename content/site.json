@@ -10,6 +10,20 @@
   "brand": "Bandung Teman Jalan",
   "routes": [
     {
+      "type": "kafe",
+      "title": "Bagelicious",
+      "lead": "Bagel",
+      "items": [
+        "One Eighty Coffee dengan area duduk dekat kolam",
+        "Mercusuar Cafe & Resto dengan bangunan tematik",
+        "Sudut Pandang di area Bandung Utara",
+        "Braci, Gia’s Grange, dan Umanari Cafe sebagai opsi lain",
+        "Cek tiket, jam buka, dan akses sebelum berangkat"
+      ],
+      "image": "/bandungtemanjalan/images/uploads/img_7246.jpg",
+      "gallery": []
+    },
+    {
       "type": "kota",
       "title": "Braga & Asia Afrika",
       "lead": "Pusat kota · sejarah & foto",
@@ -90,20 +104,6 @@
         "Pilih makan siang atau sore di sekitar"
       ],
       "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
-      "gallery": []
-    },
-    {
-      "type": "kafe",
-      "title": "Bagelicious",
-      "lead": "Favorit untuk foto & nongkrong",
-      "items": [
-        "One Eighty Coffee dengan area duduk dekat kolam",
-        "Mercusuar Cafe & Resto dengan bangunan tematik",
-        "Sudut Pandang di area Bandung Utara",
-        "Braci, Gia’s Grange, dan Umanari Cafe sebagai opsi lain",
-        "Cek tiket, jam buka, dan akses sebelum berangkat"
-      ],
-      "image": "/bandungtemanjalan/images/uploads/img_7246.jpg",
       "gallery": []
     },
     {
