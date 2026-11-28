@@ -26,7 +26,7 @@
         "Jalan Braga dan bangunan bergaya kolonial",
         "Gedung Merdeka dan kawasan Asia Afrika",
         "Alun-alun Bandung untuk istirahat",
-        "Pilihan ngopi: Kopi Purnama atau Braga Permai"
+        "Pilihan ngopi: Kopi Purnama atau Braga Permai, Tiramisusu"
       ],
       "image": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=80",
       "gallery": [
@@ -54,8 +54,8 @@
       "lead": "Pasar · sarapan · jajanan",
       "items": [
         "Jelajah Pasar Cihapit dan jajanan lokal",
-        "Sarapan atau brunch di sekitar pasar",
-        "Djaya Mandiri Sejahtera untuk menu kopitiam dan sarapan",
+        "grammars",
+        "Djaya Mandiri Sejahtera \\",
         "RM Wangi Seruni untuk ayam goreng serundeng",
         "Beli bolu di Tji Laki 9"
       ],
@@ -336,6 +336,58 @@
       "lead": "Eclectic restaurant",
       "type": "kuliner",
       "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
+    },
+    {
+      "title": "Hidden Farm Plantshop Cafe",
+      "type": "kafe",
+      "lead": "Cafe",
+      "image": "/bandungtemanjalan/images/uploads/images-3-.jpg"
+    },
+    {
+      "title": "Kisah Manis Huis",
+      "type": "kuliner",
+      "lead": "Restaurant",
+      "image": "/bandungtemanjalan/images/uploads/unnamed.webp"
+    },
+    {
+      "title": "Gia's Grange",
+      "type": "kafe",
+      "lead": "Cafe",
+      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
+    },
+    {
+      "title": "Explore Gempol",
+      "type": "kuliner",
+      "items": [
+        "Kupat Tahu",
+        "Roti Gempol"
+      ],
+      "lead": "Kopi",
+      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
+    },
+    {
+      "title": "Roti Macan",
+      "lead": "Coffee shop",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-4-.jpg"
+    },
+    {
+      "title": "Bandung Cheesecuit",
+      "type": "kuliner",
+      "lead": "cafe",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg"
+    },
+    {
+      "title": "Roti Merak",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg",
+      "type": "kuliner",
+      "lead": "cafe"
+    },
+    {
+      "title": "Warung Kopi Imah Babaturan",
+      "type": "kafe",
+      "lead": "Coffeeshop",
+      "image": "/bandungtemanjalan/images/uploads/images-6-.jpg"
     }
   ]
 }
