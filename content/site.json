@@ -21,7 +21,17 @@
         "Cek tiket, jam buka, dan akses sebelum berangkat"
       ],
       "image": "/bandungtemanjalan/images/uploads/img_7246.jpg",
-      "gallery": []
+      "gallery": [
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7205.jpg"
+        },
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7201.jpg"
+        },
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7217.jpg"
+        }
+      ]
     },
     {
       "type": "kota",
