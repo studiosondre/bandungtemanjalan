@@ -52,31 +52,6 @@ collections:
                 field: { label: Rincian, name: item, widget: string }
               - { label: Tampilkan sebagai favorit, name: featured, widget: boolean, required: false }
               - { label: Catatan konfirmasi, name: confirm, widget: string, required: false }
-          - label: Destinasi dan Rute
-            name: routes
-            widget: list
-            fields:
-              - label: Kategori
-                name: type
-                widget: select
-                options: [kota, kuliner, kafe]
-              - { label: Nama area, name: title, widget: string }
-              - { label: Label kecil, name: lead, widget: string }
-              - label: Foto landing page & sampul detail
-                name: image
-                widget: image
-                hint: Foto ini tampil di kartu destinasi pada landing page dan menjadi foto sampul halaman detail.
-              - label: Galeri foto tambahan
-                name: gallery
-                widget: list
-                required: false
-                fields:
-                  - { label: Foto, name: image, widget: image }
-                  - { label: Keterangan foto (opsional), name: caption, widget: string, required: false }
-              - label: Tempat dan aktivitas
-                name: items
-                widget: list
-                field: { label: Tempat/aktivitas, name: item, widget: string }
           - label: Rekomendasi Hotel
             name: hotels
             widget: list
@@ -110,4 +85,39 @@ collections:
             fields:
               - { label: Pertanyaan, name: question, widget: string }
               - { label: Jawaban, name: answer, widget: text }
-
+      - name: destinations
+        label: Destinasi dan Galeri
+        file: content/routes.json
+        format: json
+        fields:
+          - label: Daftar destinasi (buka nama tempat untuk mengedit foto)
+            name: routes
+            widget: list
+            summary: '{{fields.title}} — {{fields.lead}}'
+            collapsed: true
+            label_singular: Tambah destinasi
+            hint: Pilih nama tempat, lalu ubah foto landing page atau galeri foto yang tampil saat pengunjung membuka halaman detail.
+            fields:
+              - { label: Nama tempat atau kafe, name: title, widget: string }
+              - label: Kategori
+                name: type
+                widget: select
+                options: [kota, kuliner, kafe]
+              - { label: Deskripsi singkat, name: lead, widget: string }
+              - label: Foto landing page dan sampul detail
+                name: image
+                widget: image
+                hint: Foto ini tampil pada kartu destinasi di halaman utama dan sebagai foto sampul saat tempat dibuka.
+              - label: Galeri foto halaman detail
+                name: gallery
+                widget: list
+                required: false
+                label_singular: Tambah foto galeri
+                hint: Tambahkan foto yang ingin dilihat pengunjung setelah membuka tempat ini. Anda bisa mengisi lebih dari satu foto.
+                fields:
+                  - { label: Foto galeri, name: image, widget: image }
+                  - { label: Keterangan foto (opsional), name: caption, widget: string, required: false }
+              - label: Tempat dan aktivitas (opsional)
+                name: items
+                widget: list
+                field: { label: Tempat/aktivitas, name: item, widget: string }
