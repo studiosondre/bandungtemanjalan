@@ -1,0 +1,329 @@
+{
+  "routes": [
+    {
+      "type": "kafe",
+      "title": "Bagelicious",
+      "lead": "Bagel",
+      "items": [
+        "One Eighty Coffee dengan area duduk dekat kolam",
+        "Mercusuar Cafe & Resto dengan bangunan tematik",
+        "Sudut Pandang di area Bandung Utara",
+        "Braci, Gia’s Grange, dan Umanari Cafe sebagai opsi lain",
+        "Cek tiket, jam buka, dan akses sebelum berangkat"
+      ],
+      "image": "/bandungtemanjalan/images/uploads/img_7246.jpg",
+      "gallery": [
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7205.jpg"
+        },
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7201.jpg"
+        },
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7217.jpg"
+        }
+      ]
+    },
+    {
+      "type": "kota",
+      "title": "Braga & Asia Afrika",
+      "lead": "Pusat kota · sejarah & foto",
+      "items": [
+        "Jalan Braga dan bangunan bergaya kolonial",
+        "Gedung Merdeka dan kawasan Asia Afrika",
+        "Alun-alun Bandung untuk istirahat",
+        "Pilihan ngopi: Kopi Purnama atau Braga Permai"
+      ],
+      "image": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=80",
+      "gallery": [
+        {
+          "image": "/bandungtemanjalan/images/uploads/img_7246.jpg"
+        }
+      ]
+    },
+    {
+      "type": "kota",
+      "title": "Gedung Sate & Gasibu",
+      "lead": "Ikon Bandung · jalan santai",
+      "items": [
+        "Foto di area luar Gedung Sate",
+        "Jalan santai di Lapangan Gasibu",
+        "Museum Gedung Sate (cek jadwal kunjungan)",
+        "Lanjut makan di kawasan Dipatiukur atau Riau"
+      ],
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Cihapit",
+      "lead": "Pasar · sarapan · jajanan",
+      "items": [
+        "Jelajah Pasar Cihapit dan jajanan lokal",
+        "Sarapan atau brunch di sekitar pasar",
+        "Djaya Mandiri Sejahtera untuk menu kopitiam dan sarapan",
+        "RM Wangi Seruni untuk ayam goreng serundeng",
+        "Beli bolu di Tji Laki 9"
+      ],
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kafe",
+      "title": "Dago & Dago Atas",
+      "lead": "Kafe · udara sejuk · pemandangan",
+      "items": [
+        "Coffee Eiji dan pilihan kafe sekitar",
+        "De.U Coffee untuk area indoor/outdoor",
+        "1994 Coffee & Creative Space",
+        "Waktu santai dan sesi foto"
+      ],
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kafe",
+      "title": "Ciumbuleuit",
+      "lead": "Kafe · suasana hijau",
+      "items": [
+        "Masagi Coffee dengan area outdoor",
+        "Nara Park untuk pilihan makan bersama",
+        "Pilih tempat sesuai suasana dan anggaran",
+        "Kawasan ini cocok digabung dengan Dago"
+      ],
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kafe",
+      "title": "Progo & Riau",
+      "lead": "Kafe · belanja · kuliner",
+      "items": [
+        "Sejiwa Coffee di kawasan Progo",
+        "Jelajah toko dan factory outlet di Riau",
+        "Wheels Coffee Roasters untuk rehat ngopi",
+        "Pilih makan siang atau sore di sekitar"
+      ],
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Paskal & Cibadak",
+      "lead": "Kuliner · jajanan · malam",
+      "items": [
+        "Paskal Food Market dengan banyak pilihan gerai",
+        "Jajanan dan kuliner malam di koridor Cibadak",
+        "Cocok untuk grup dengan selera berbeda",
+        "Jam operasional tiap tenant bisa berbeda"
+      ],
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kota",
+      "title": "Lembang & Bandung Utara",
+      "lead": "Alam · kafe · perjalanan sehari",
+      "items": [
+        "Pilih destinasi alam sesuai minat",
+        "Gia’s Grange untuk suasana taman",
+        "Sudut Pandang atau kafe sekitar sebagai opsi",
+        "Perjalanan lebih nyaman dengan mobil; tiket terpisah"
+      ],
+      "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Toko Bubur DPR · Cibeunying Kidul",
+      "lead": "Bubur · sarapan · topping pilihan",
+      "items": [
+        "Toko Bubur di Bawah Pohon Rindang",
+        "Bubur gaya Kanton dengan pilihan bebek asap, saikoro, atau udang",
+        "Cek antrean dan jam buka sebelum berangkat"
+      ],
+      "image": "https://images.unsplash.com/photo-1577303935007-0d306ee638cf?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "RM Abah Harja · Halimun",
+      "lead": "Masakan Sunda · ayam bekakak",
+      "items": [
+        "Ayam bekakak panggang berbumbu rempah",
+        "Nasi liwet dan pilihan sambal",
+        "Lokasi di kawasan Halimun, Lengkong"
+      ],
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "RM Wangi Seruni · Cihapit",
+      "lead": "Masakan rumahan · ayam serundeng",
+      "items": [
+        "Ayam goreng serundeng rempah",
+        "Pilihan semur sengkel dan sop",
+        "Lokasi di Jalan Cisangkuy, dekat Cihapit"
+      ],
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "BMB Canteen · Sukajadi",
+      "lead": "Pastrami sandwich · menu daging",
+      "items": [
+        "Sandwich pastrami dengan roti sourdough",
+        "Daging disiapkan di open kitchen",
+        "Lokasi di Jalan Sirnagalih, Sukajadi"
+      ],
+      "image": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Dimsum Sembilan Ayam · Pasir Kaliki",
+      "lead": "Dimsum · cheong fun · bakmi",
+      "items": [
+        "Pilihan dimsum kukus dan goreng",
+        "Coba cheong fun, bakmi, atau mantau",
+        "Lokasi di Jalan Pasir Kaliki"
+      ],
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Bakso Tjap Haji · Burangrang",
+      "lead": "Bakso sapi · kaldu tulang",
+      "items": [
+        "Bakso dengan pilihan sumsum, tetelan, dan koyor",
+        "Ada mie yamin dan soto daging",
+        "Cek antrean di kawasan Burangrang"
+      ],
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Djaya Mandiri Sejahtera · Cihapit",
+      "lead": "Kopitiam · sarapan · roti jala",
+      "items": [
+        "Nasi lemak, bubur ayam, dan roti jala",
+        "Kopi butter dan kaya toast untuk teman sarapan",
+        "Lokasi di Jalan Nanas, kawasan Cihapit"
+      ],
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Obihiro Nikudon · Paskal",
+      "lead": "Nikudon · rice bowl · open kitchen",
+      "items": [
+        "Nasi dengan daging sapi panggang",
+        "Pilihan kabayaki, truffle, dan omelette nikudon",
+        "Lokasi di area Paskal Hyper Square"
+      ],
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Donat Subur Jaya · Braga",
+      "lead": "Donat klasik · jajanan manis",
+      "items": [
+        "Donat gula dan glaze klasik",
+        "Ada varian pistachio, matcha, serta mochi",
+        "Cek ketersediaan dan hari buka sebelum datang"
+      ],
+      "image": "https://images.unsplash.com/photo-1551024506-0ccd828d3071?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Rumah Sejoli · Purnawarman",
+      "lead": "Kopitiam Melayu · nasi lemak",
+      "items": [
+        "Nasi lemak, char kway teow, dan mie kari",
+        "Camilan kaya toast, cakue, dan pisang goreng",
+        "Lokasi di Jalan Purnawarman"
+      ],
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Sambel Hejo Natuna · Sumur Bandung",
+      "lead": "Masakan Sunda · sambal hejo",
+      "items": [
+        "Ayam goreng dan cimplung hejo",
+        "Pilihan makan rumahan khas Sunda",
+        "Lokasi di Jalan Natuna"
+      ],
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Bakso Bintang Asia · Sabang",
+      "lead": "Bakso · kuah ala pho",
+      "items": [
+        "Bakso dengan kuah bening berempah",
+        "Pilihan nasi daging bakar dan kwetiau",
+        "Dekat Pasar Cihapit, di Jalan Sabang"
+      ],
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Sate Taichan Bengawan · Cihapit",
+      "lead": "Sate ayam · sambal pedas",
+      "items": [
+        "Taichan ayam dengan jeruk nipis dan sambal",
+        "Ada sate kulit dan chicken wings",
+        "Lokasi di Taman Cibeunying"
+      ],
+      "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Tsukamie Noodle Bar · H. Wasid",
+      "lead": "Bakmi · sentuhan Jepang",
+      "items": [
+        "Coba La Mian atau Nai Mian",
+        "Ada gyoza, chili wonton, dan ekado",
+        "Lokasi di Jalan H. Wasid"
+      ],
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Drunk Baker · Cihapit & Bahureksa",
+      "lead": "Bakery · Hong Kong & Hokkaido toast",
+      "items": [
+        "Hokkaido Toast dan toast dengan butter",
+        "Pilihan roti dan minuman segar",
+        "Cek cabang Cihapit atau Bahureksa"
+      ],
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    },
+    {
+      "type": "kuliner",
+      "title": "Dapoer Pandan Wangi · Lengkong",
+      "lead": "Masakan Sunda · makan bersama",
+      "items": [
+        "Pilihan lauk ayam, ikan, udang, dan sayur",
+        "Cocok untuk makan bersama keluarga atau rombongan",
+        "Ada cabang Patuha dan Pasirkoja"
+      ],
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
+      "gallery": []
+    }
+  ]
+}
