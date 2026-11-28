@@ -318,6 +318,24 @@
       ],
       "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
       "gallery": []
+    },
+    {
+      "title": "Deli Bake House",
+      "type": "kuliner",
+      "lead": "Pastry",
+      "image": "/bandungtemanjalan/images/uploads/images.jpg"
+    },
+    {
+      "title": "Mr. Chew Kopitiam",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-1-.jpg",
+      "lead": "Coffeeshop"
+    },
+    {
+      "title": "Opera Courtyard Bandung",
+      "lead": "Eclectic restaurant",
+      "type": "kuliner",
+      "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
     }
   ]
 }
