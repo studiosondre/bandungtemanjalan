@@ -62,7 +62,10 @@ collections:
                 options: [kota, kuliner, kafe]
               - { label: Nama area, name: title, widget: string }
               - { label: Label kecil, name: lead, widget: string }
-              - { label: Foto area, name: image, widget: image }
+              - label: Foto landing page & sampul detail
+                name: image
+                widget: image
+                hint: Foto ini tampil di kartu destinasi pada landing page dan menjadi foto sampul halaman detail.
               - label: Galeri foto tambahan
                 name: gallery
                 widget: list
