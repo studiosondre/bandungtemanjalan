@@ -1,0 +1,103 @@
+backend:
+  name: turbo-github
+  turbo_site_id: YOUR_DECAP_TURBO_SITE_ID
+  branch: main
+site_url: https://studiosondre.github.io/bandungtemanjalan
+media_folder: images/uploads
+public_folder: /bandungtemanjalan/images/uploads
+publish_mode: simple
+collections:
+  - name: site
+    label: Konten Website
+    files:
+      - name: content
+        label: Pengaturan dan Konten
+        file: content/site.json
+        format: json
+        fields:
+          - { label: Nama Brand, name: brand, widget: string }
+          - { label: Nomor WhatsApp internasional tanpa +, name: phone, widget: string }
+          - { label: Nama Instagram, name: instagram, widget: string }
+          - { label: URL Instagram, name: instagramUrl, widget: string }
+          - label: Kontak dan Informasi Layanan
+            name: contact
+            widget: object
+            fields:
+              - { label: Kalimat footer, name: tagline, widget: text }
+              - { label: Jam admin, name: hours, widget: string }
+              - { label: Area layanan, name: area, widget: string }
+          - label: Hero
+            name: hero
+            widget: object
+            fields:
+              - { label: Label kecil, name: label, widget: string }
+              - { label: Judul utama, name: title, widget: string }
+              - { label: Deskripsi, name: description, widget: text }
+              - { label: Keterangan singkat, name: note, widget: string }
+          - label: Foto utama
+            name: photos
+            widget: object
+            fields:
+              - { label: Foto hero, name: hero, widget: image }
+          - label: Paket dan Harga
+            name: packages
+            widget: list
+            fields:
+              - { label: Nama paket, name: name, widget: string }
+              - { label: Harga, name: price, widget: string }
+              - { label: Durasi dan jumlah orang, name: unit, widget: string }
+              - label: Isi paket
+                name: features
+                widget: list
+                field: { label: Rincian, name: item, widget: string }
+              - { label: Tampilkan sebagai favorit, name: featured, widget: boolean, required: false }
+              - { label: Catatan konfirmasi, name: confirm, widget: string, required: false }
+          - label: Destinasi dan Rute
+            name: routes
+            widget: list
+            fields:
+              - label: Kategori
+                name: type
+                widget: select
+                options: [kota, kuliner, kafe]
+              - { label: Nama area, name: title, widget: string }
+              - { label: Label kecil, name: lead, widget: string }
+              - { label: Foto area, name: image, widget: image }
+              - label: Tempat dan aktivitas
+                name: items
+                widget: list
+                field: { label: Tempat/aktivitas, name: item, widget: string }
+          - label: Rekomendasi Hotel
+            name: hotels
+            widget: list
+            fields:
+              - { label: Nama hotel, name: name, widget: string }
+              - { label: Area, name: area, widget: string }
+              - { label: Harga angka (ribu rupiah), name: price, widget: number }
+              - { label: Harga yang tampil, name: priceLabel, widget: string }
+          - label: Kendaraan
+            name: cars
+            widget: list
+            fields:
+              - { label: Ikon/emoji, name: icon, widget: string }
+              - { label: Nama kendaraan, name: name, widget: string }
+              - label: Jenis
+                name: type
+                widget: select
+                options: [self, driver]
+              - { label: Harga, name: price, widget: string }
+              - { label: Deskripsi, name: desc, widget: text }
+          - label: Dokumentasi
+            name: docs
+            widget: list
+            fields:
+              - { label: Ikon/emoji, name: icon, widget: string }
+              - { label: Nama layanan, name: title, widget: string }
+              - { label: Harga, name: price, widget: string }
+          - label: FAQ
+            name: faqs
+            widget: list
+            fields:
+              - { label: Pertanyaan, name: question, widget: string }
+              - { label: Jawaban, name: answer, widget: text }
+
