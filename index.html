@@ -40,7 +40,7 @@ body{background:radial-gradient(ellipse at 90% 4%,#dce8dc 0,transparent 29rem),v
 <script>
 // Konten website dikelola melalui admin dan disimpan di content/site.json.
 Promise.all([fetch('content/site.json?v='+Date.now()),fetch('content/routes.json?v='+Date.now())]).then(async([response,routesResponse])=>{if(!response.ok||!routesResponse.ok)throw new Error('Konten situs tidak dapat dimuat');const config=await response.json();config.routes=(await routesResponse.json()).routes;return config}).then(CONFIG=>{
-const assetURL=(path)=>/^https?:\/\//i.test(path||'')?path:new URL(String(path||'' ).replace(/^\//,''),document.baseURI).href;
+const assetURL=(path)=>/^https?:\/\//i.test(path||'')?path:new URL(String(path||'').replace(/^\/bandungtemanjalan\//,'').replace(/^\//,''),document.baseURI).href;
 const wa=(message)=>`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(message)}`;
 document.querySelectorAll('[data-brand]').forEach(e=>e.textContent=CONFIG.brand);document.querySelectorAll('[data-phone-text]').forEach(e=>{e.textContent='+'+CONFIG.phone;e.href=wa('Halo, saya ingin konsultasi perjalanan di Bandung.')});document.querySelectorAll('[data-instagram]').forEach(e=>{e.textContent=CONFIG.instagram;e.href=CONFIG.instagramUrl});document.querySelectorAll('.wa-link').forEach(e=>e.href=wa(e.dataset.message||'Halo!'));
 document.querySelector('.hero-img').style.backgroundImage=`linear-gradient(0deg,#1d302c88,transparent 55%),url('${assetURL(CONFIG.photos.hero)}')`;
