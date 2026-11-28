@@ -11,7 +11,7 @@
 html, body, #nc-root { min-height: 100%; background: var(--cms-wash) !important; }
 body { color: var(--cms-ink); font-family: Inter, "Segoe UI", sans-serif !important; }
 [class*="AppMainContainer"], [class*="EditorContainer"] { background: var(--cms-wash) !important; }
-.Pane2, [class*="PreviewPaneContainer"], .Resizer { display: none !important; }
+.Pane2, .Resizer { display: none !important; }
 .Pane1 { width: 100% !important; flex: 1 1 100% !important; max-width: 1080px !important; margin: 0 auto !important; }
 [class*="EditorContainer"] { width: 100% !important; }
 [class*="FieldLabel"] {
