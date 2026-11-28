@@ -113,7 +113,27 @@ button[title="Toggle preview"], button[title="Sync scrolling"] { display: none !
 [class*="TopBar-StyledListItem"] button:first-child { left: 8px !important; }
 [class*="TopBar-StyledListItem"] button:last-child { right: 8px !important; opacity: 0 !important; }
 [class*="ListItem-listControlItem"]:hover [class*="TopBar-StyledListItem"] button:last-child { opacity: .55 !important; }
-[aria-roledescription="sortable"] { display: none !important; }
+[aria-roledescription="sortable"] {
+  display: flex !important;
+  position: absolute !important;
+  top: 8px !important;
+  right: 44px !important;
+  z-index: 4 !important;
+  width: 34px !important;
+  height: 34px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 9px !important;
+  color: var(--cms-green) !important;
+  opacity: .7 !important;
+  cursor: grab !important;
+  background: transparent !important;
+}
+[aria-roledescription="sortable"]:hover {
+  opacity: 1 !important;
+  background: #e4eee4 !important;
+}
+[aria-roledescription="sortable"]:active { cursor: grabbing !important; }
 [class*="NestedObjectLabel"] {
   display: flex !important;
   min-height: 50px !important;
