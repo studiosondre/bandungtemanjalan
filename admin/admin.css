@@ -8,7 +8,8 @@
   --cms-wash: #f4f7f2;
   --cms-green: #477454;
 }
-html, body, #nc-root { min-height: 100%; background: var(--cms-wash) !important; }
+html, body { height: 100%; min-height: 100vh; background: var(--cms-wash) !important; }
+#nc-root, [class*="AppMainContainer"] { height: 100vh !important; min-height: 100vh !important; background: var(--cms-wash) !important; }
 body { color: var(--cms-ink); font-family: Inter, "Segoe UI", sans-serif !important; }
 [class*="AppMainContainer"], [class*="EditorContainer"] { background: var(--cms-wash) !important; }
 .Pane2, .Resizer { display: none !important; }
