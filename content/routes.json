@@ -19,6 +19,12 @@
       ]
     },
     {
+      "title": "Deli Bake House",
+      "type": "kuliner",
+      "lead": "Pastry",
+      "image": "/bandungtemanjalan/images/uploads/images.jpg"
+    },
+    {
       "type": "kota",
       "title": "Braga & Asia Afrika",
       "lead": "Pusat kota · sejarah & foto",
@@ -140,6 +146,24 @@
       "gallery": []
     },
     {
+      "title": "Roti Macan",
+      "lead": "Coffee shop",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-4-.jpg"
+    },
+    {
+      "title": "Opera Courtyard Bandung",
+      "lead": "Eclectic restaurant",
+      "type": "kuliner",
+      "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
+    },
+    {
+      "title": "Warung Kopi Imah Babaturan",
+      "type": "kafe",
+      "lead": "Coffeeshop",
+      "image": "/bandungtemanjalan/images/uploads/images-6-.jpg"
+    },
+    {
       "type": "kuliner",
       "title": "RM Abah Harja · Halimun",
       "lead": "Masakan Sunda · ayam bekakak",
@@ -152,6 +176,24 @@
       "gallery": []
     },
     {
+      "title": "Roti Merak",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg",
+      "type": "kuliner",
+      "lead": "cafe"
+    },
+    {
+      "title": "Mr. Chew Kopitiam",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-1-.jpg",
+      "lead": "Coffeeshop"
+    },
+    {
+      "title": "Gia's Grange",
+      "type": "kafe",
+      "lead": "Cafe",
+      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
+    },
+    {
       "type": "kuliner",
       "title": "RM Wangi Seruni · Cihapit",
       "lead": "Masakan rumahan · ayam serundeng",
@@ -162,6 +204,12 @@
       ],
       "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
       "gallery": []
+    },
+    {
+      "title": "Bandung Cheesecuit",
+      "type": "kuliner",
+      "lead": "cafe",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg"
     },
     {
       "type": "kuliner",
@@ -198,6 +246,12 @@
       ],
       "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
       "gallery": []
+    },
+    {
+      "title": "Hidden Farm Plantshop Cafe",
+      "type": "kafe",
+      "lead": "Cafe",
+      "image": "/bandungtemanjalan/images/uploads/images-3-.jpg"
     },
     {
       "type": "kuliner",
@@ -260,6 +314,12 @@
       "gallery": []
     },
     {
+      "title": "Kisah Manis Huis",
+      "type": "kuliner",
+      "lead": "Restaurant",
+      "image": "/bandungtemanjalan/images/uploads/unnamed.webp"
+    },
+    {
       "type": "kuliner",
       "title": "Bakso Bintang Asia · Sabang",
       "lead": "Bakso · kuah ala pho",
@@ -270,6 +330,16 @@
       ],
       "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=600&q=80",
       "gallery": []
+    },
+    {
+      "title": "Explore Gempol",
+      "type": "kuliner",
+      "items": [
+        "Kupat Tahu",
+        "Roti Gempol"
+      ],
+      "lead": "Kopi",
+      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
     },
     {
       "type": "kuliner",
@@ -318,76 +388,6 @@
       ],
       "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
       "gallery": []
-    },
-    {
-      "title": "Deli Bake House",
-      "type": "kuliner",
-      "lead": "Pastry",
-      "image": "/bandungtemanjalan/images/uploads/images.jpg"
-    },
-    {
-      "title": "Mr. Chew Kopitiam",
-      "type": "kafe",
-      "image": "/bandungtemanjalan/images/uploads/images-1-.jpg",
-      "lead": "Coffeeshop"
-    },
-    {
-      "title": "Opera Courtyard Bandung",
-      "lead": "Eclectic restaurant",
-      "type": "kuliner",
-      "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
-    },
-    {
-      "title": "Hidden Farm Plantshop Cafe",
-      "type": "kafe",
-      "lead": "Cafe",
-      "image": "/bandungtemanjalan/images/uploads/images-3-.jpg"
-    },
-    {
-      "title": "Kisah Manis Huis",
-      "type": "kuliner",
-      "lead": "Restaurant",
-      "image": "/bandungtemanjalan/images/uploads/unnamed.webp"
-    },
-    {
-      "title": "Gia's Grange",
-      "type": "kafe",
-      "lead": "Cafe",
-      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
-    },
-    {
-      "title": "Explore Gempol",
-      "type": "kuliner",
-      "items": [
-        "Kupat Tahu",
-        "Roti Gempol"
-      ],
-      "lead": "Kopi",
-      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
-    },
-    {
-      "title": "Roti Macan",
-      "lead": "Coffee shop",
-      "type": "kafe",
-      "image": "/bandungtemanjalan/images/uploads/images-4-.jpg"
-    },
-    {
-      "title": "Bandung Cheesecuit",
-      "type": "kuliner",
-      "lead": "cafe",
-      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg"
-    },
-    {
-      "title": "Roti Merak",
-      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg",
-      "type": "kuliner",
-      "lead": "cafe"
-    },
-    {
-      "title": "Warung Kopi Imah Babaturan",
-      "type": "kafe",
-      "lead": "Coffeeshop",
-      "image": "/bandungtemanjalan/images/uploads/images-6-.jpg"
     }
   ]
 }
