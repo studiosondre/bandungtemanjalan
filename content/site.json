@@ -1,0 +1,277 @@
+{
+  "brand": "Bandung Teman Jalan",
+  "phone": "6281234567890",
+  "instagram": "@bandungtemanjalan",
+  "instagramUrl": "https://instagram.com/bandungtemanjalan",
+  "photos": {
+    "hero": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85"
+  },
+  "packages": [
+    {
+      "name": "Teman Jalan Harian",
+      "price": "Rp450.000",
+      "unit": "maks. 8 jam · 1–2 orang",
+      "features": [
+        "Teman jalan lokal",
+        "Bantuan menyusun rute",
+        "Foto/video sederhana dengan ponsel"
+      ]
+    },
+    {
+      "name": "Tour Kafe atau Kuliner",
+      "price": "Mulai Rp550.000",
+      "unit": "maks. 6 jam · 1–2 orang",
+      "features": [
+        "Teman jalan",
+        "Rute pilihan sesuai minat",
+        "Makanan, tiket, parkir & transport dibayar terpisah"
+      ],
+      "featured": true
+    },
+    {
+      "name": "Teman Jalan + Dokumentasi Kamera",
+      "price": "Mulai Rp950.000",
+      "unit": "maks. 4 jam",
+      "features": [
+        "Teman jalan dan fotografer",
+        "Jumlah foto edit dikonfirmasi",
+        "Waktu pengiriman dikonfirmasi"
+      ],
+      "confirm": "Perlu konfirmasi fotografer"
+    },
+    {
+      "name": "Seharian + Dokumentasi Kamera",
+      "price": "Mulai Rp1.450.000",
+      "unit": "maks. 8 jam",
+      "features": [
+        "Teman jalan seharian",
+        "Dokumentasi kamera",
+        "Konfirmasi ketersediaan fotografer"
+      ],
+      "confirm": "Perlu konfirmasi ketersediaan"
+    },
+    {
+      "name": "Paket 2 Hari 1 Malam",
+      "price": "Mulai Rp1.850.000",
+      "unit": "layanan pendamping & dokumentasi sesuai pilihan",
+      "features": [
+        "Rute 2 hari yang fleksibel",
+        "Pilih pendamping dan dokumentasi",
+        "Hotel, makanan & mobil terpisah"
+      ],
+      "confirm": "Rincian sesuai kebutuhan"
+    }
+  ],
+  "routes": [
+    {
+      "type": "kota",
+      "title": "Braga & Asia Afrika",
+      "lead": "Pusat kota · sejarah & foto",
+      "items": [
+        "Jalan Braga dan bangunan bergaya kolonial",
+        "Gedung Merdeka dan kawasan Asia Afrika",
+        "Alun-alun Bandung untuk istirahat",
+        "Pilihan ngopi: Kopi Purnama atau Braga Permai"
+      ],
+      "image": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kota",
+      "title": "Gedung Sate & Gasibu",
+      "lead": "Ikon Bandung · jalan santai",
+      "items": [
+        "Foto di area luar Gedung Sate",
+        "Jalan santai di Lapangan Gasibu",
+        "Museum Gedung Sate (cek jadwal kunjungan)",
+        "Lanjut makan di kawasan Dipatiukur atau Riau"
+      ],
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kuliner",
+      "title": "Cihapit",
+      "lead": "Pasar · sarapan · jajanan",
+      "items": [
+        "Jelajah Pasar Cihapit dan jajanan lokal",
+        "Sarapan atau brunch di sekitar pasar",
+        "BMB Canteen sebagai pilihan makan",
+        "Beli bolu di Tji Laki 9"
+      ],
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kafe",
+      "title": "Dago & Dago Atas",
+      "lead": "Kafe · udara sejuk · pemandangan",
+      "items": [
+        "Coffee Eiji dan pilihan kafe sekitar",
+        "De.U Coffee untuk area indoor/outdoor",
+        "1994 Coffee & Creative Space",
+        "Waktu santai dan sesi foto"
+      ],
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kafe",
+      "title": "Ciumbuleuit",
+      "lead": "Kafe · suasana hijau",
+      "items": [
+        "Masagi Coffee dengan area outdoor",
+        "Nara Park untuk pilihan makan bersama",
+        "Pilih tempat sesuai suasana dan anggaran",
+        "Kawasan ini cocok digabung dengan Dago"
+      ],
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kafe",
+      "title": "Progo & Riau",
+      "lead": "Kafe · belanja · kuliner",
+      "items": [
+        "Sejiwa Coffee di kawasan Progo",
+        "Jelajah toko dan factory outlet di Riau",
+        "Wheels Coffee Roasters untuk rehat ngopi",
+        "Pilih makan siang atau sore di sekitar"
+      ],
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kafe",
+      "title": "Kafe dengan konsep unik",
+      "lead": "Favorit untuk foto & nongkrong",
+      "items": [
+        "One Eighty Coffee dengan area duduk dekat kolam",
+        "Mercusuar Cafe & Resto dengan bangunan tematik",
+        "Sudut Pandang di area Bandung Utara",
+        "Braci, Gia’s Grange, dan Umanari Cafe sebagai opsi lain",
+        "Cek tiket, jam buka, dan akses sebelum berangkat"
+      ],
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kuliner",
+      "title": "Paskal & Cibadak",
+      "lead": "Kuliner · jajanan · malam",
+      "items": [
+        "Paskal Food Market dengan banyak pilihan gerai",
+        "Jajanan dan kuliner malam di koridor Cibadak",
+        "Cocok untuk grup dengan selera berbeda",
+        "Jam operasional tiap tenant bisa berbeda"
+      ],
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "type": "kota",
+      "title": "Lembang & Bandung Utara",
+      "lead": "Alam · kafe · perjalanan sehari",
+      "items": [
+        "Pilih destinasi alam sesuai minat",
+        "Gia’s Grange untuk suasana taman",
+        "Sudut Pandang atau kafe sekitar sebagai opsi",
+        "Perjalanan lebih nyaman dengan mobil; tiket terpisah"
+      ],
+      "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "House Sangkuriang",
+      "area": "Dago",
+      "price": 313,
+      "priceLabel": "Mulai Rp313.000/malam"
+    },
+    {
+      "name": "Vio Hotel Surapati",
+      "area": "Dago",
+      "price": 313,
+      "priceLabel": "Mulai Rp313.000/malam"
+    },
+    {
+      "name": "favehotel Braga",
+      "area": "Braga",
+      "price": 430,
+      "priceLabel": "Mulai Rp430.000/malam"
+    }
+  ],
+  "cars": [
+    {
+      "icon": "🚗",
+      "name": "City car",
+      "type": "self",
+      "price": "Lepas kunci mulai Rp300.000/hari",
+      "desc": "Pilihan ringkas untuk perjalanan dalam kota."
+    },
+    {
+      "icon": "🚙",
+      "name": "MPV (Avanza / Xenia)",
+      "type": "self",
+      "price": "Tarif dikonfirmasi",
+      "desc": "Lebih lega untuk teman atau keluarga kecil."
+    },
+    {
+      "icon": "🧑‍✈️",
+      "name": "Mobil dengan sopir",
+      "type": "driver",
+      "price": "Mulai Rp700.000/hari",
+      "desc": "Berkeliling dengan sopir dari penyedia rental."
+    }
+  ],
+  "docs": [
+    [
+      "📸",
+      "Foto kamera · 2 jam",
+      "Mulai Rp550.000"
+    ],
+    [
+      "🌿",
+      "Foto kamera · 4 jam",
+      "Mulai Rp700.000"
+    ],
+    [
+      "🎬",
+      "Foto & video konten singkat",
+      "Harga sesuai kebutuhan"
+    ]
+  ],
+  "faqs": [
+    [
+      "Bisa jalan sendiri atau hanya berdua?",
+      "Bisa. Layanan terbuka untuk solo traveler, pasangan, teman, dan keluarga kecil. Jumlah peserta dan rute akan disesuaikan."
+    ],
+    [
+      "Apakah makanan, hotel, dan transportasi termasuk?",
+      "Belum termasuk. Harga paket adalah biaya layanan; makanan, tiket, parkir, transportasi, hotel, dan mobil dipilih serta dibayar terpisah."
+    ],
+    [
+      "Bisa request tempat sendiri?",
+      "Bisa. Kirim daftar tempat atau minatmu, lalu kita susun rute yang masuk akal dengan waktu dan kondisi lokasi."
+    ],
+    [
+      "Apakah bisa hanya menyewa jasa foto?",
+      "Bisa. Ceritakan jenis sesi dan lokasi yang diinginkan. Cakupan, hasil foto, dan biaya akan dikonfirmasi."
+    ],
+    [
+      "Bagaimana jika hujan atau tempat tutup?",
+      "Admin akan menghubungi untuk menyesuaikan rute atau opsi indoor. Perubahan dibicarakan bersama sebelum perjalanan."
+    ],
+    [
+      "Apakah harga berubah saat akhir pekan?",
+      "Bisa berubah mengikuti tanggal, durasi, jumlah orang, rute, dan ketersediaan layanan atau penyedia. Harga akhir dikonfirmasi sebelum booking."
+    ],
+    [
+      "Bagaimana aturan pembayaran dan pembatalan?",
+      "Aturan pembayaran, perubahan tanggal, dan pembatalan disampaikan admin bersama rincian pesanan. Booking dikunci setelah Anda menyetujui aturan tersebut."
+    ]
+  ],
+  "hero": {
+    "title": "Jalan-jalan di Bandung, ada teman dan kenangan yang dibawa pulang.",
+    "description": "Pilih rute kafe estetik, kuliner hits, atau jalan santai bareng teman lokal. Bisa tambah foto kamera, konten, hotel, dan mobil.",
+    "label": "Kenalan dengan Bandung, bareng teman lokal",
+    "note": "Rute fleksibel • Bisa solo, berdua, atau grup kecil"
+  },
+  "contact": {
+    "tagline": "Teman lokal untuk menjelajahi Bandung dengan ritme dan cerita versimu sendiri.",
+    "hours": "Setiap hari, 08.00–20.00 WIB",
+    "area": "Kota Bandung dan area sekitar, menyesuaikan rute dan kesepakatan."
+  }
+}
