@@ -217,51 +217,51 @@
     }
   ],
   "docs": [
-    [
-      "📸",
-      "Foto kamera · 2 jam",
-      "Mulai Rp550.000"
-    ],
-    [
-      "🌿",
-      "Foto kamera · 4 jam",
-      "Mulai Rp700.000"
-    ],
-    [
-      "🎬",
-      "Foto & video konten singkat",
-      "Harga sesuai kebutuhan"
-    ]
+    {
+      "icon": "📸",
+      "title": "Foto kamera · 2 jam",
+      "price": "Mulai Rp550.000"
+    },
+    {
+      "icon": "🌿",
+      "title": "Foto kamera · 4 jam",
+      "price": "Mulai Rp700.000"
+    },
+    {
+      "icon": "🎬",
+      "title": "Foto & video konten singkat",
+      "price": "Harga sesuai kebutuhan"
+    }
   ],
   "faqs": [
-    [
-      "Bisa jalan sendiri atau hanya berdua?",
-      "Bisa. Layanan terbuka untuk solo traveler, pasangan, teman, dan keluarga kecil. Jumlah peserta dan rute akan disesuaikan."
-    ],
-    [
-      "Apakah makanan, hotel, dan transportasi termasuk?",
-      "Belum termasuk. Harga paket adalah biaya layanan; makanan, tiket, parkir, transportasi, hotel, dan mobil dipilih serta dibayar terpisah."
-    ],
-    [
-      "Bisa request tempat sendiri?",
-      "Bisa. Kirim daftar tempat atau minatmu, lalu kita susun rute yang masuk akal dengan waktu dan kondisi lokasi."
-    ],
-    [
-      "Apakah bisa hanya menyewa jasa foto?",
-      "Bisa. Ceritakan jenis sesi dan lokasi yang diinginkan. Cakupan, hasil foto, dan biaya akan dikonfirmasi."
-    ],
-    [
-      "Bagaimana jika hujan atau tempat tutup?",
-      "Admin akan menghubungi untuk menyesuaikan rute atau opsi indoor. Perubahan dibicarakan bersama sebelum perjalanan."
-    ],
-    [
-      "Apakah harga berubah saat akhir pekan?",
-      "Bisa berubah mengikuti tanggal, durasi, jumlah orang, rute, dan ketersediaan layanan atau penyedia. Harga akhir dikonfirmasi sebelum booking."
-    ],
-    [
-      "Bagaimana aturan pembayaran dan pembatalan?",
-      "Aturan pembayaran, perubahan tanggal, dan pembatalan disampaikan admin bersama rincian pesanan. Booking dikunci setelah Anda menyetujui aturan tersebut."
-    ]
+    {
+      "question": "Bisa jalan sendiri atau hanya berdua?",
+      "answer": "Bisa. Layanan terbuka untuk solo traveler, pasangan, teman, dan keluarga kecil. Jumlah peserta dan rute akan disesuaikan."
+    },
+    {
+      "question": "Apakah makanan, hotel, dan transportasi termasuk?",
+      "answer": "Belum termasuk. Harga paket adalah biaya layanan; makanan, tiket, parkir, transportasi, hotel, dan mobil dipilih serta dibayar terpisah."
+    },
+    {
+      "question": "Bisa request tempat sendiri?",
+      "answer": "Bisa. Kirim daftar tempat atau minatmu, lalu kita susun rute yang masuk akal dengan waktu dan kondisi lokasi."
+    },
+    {
+      "question": "Apakah bisa hanya menyewa jasa foto?",
+      "answer": "Bisa. Ceritakan jenis sesi dan lokasi yang diinginkan. Cakupan, hasil foto, dan biaya akan dikonfirmasi."
+    },
+    {
+      "question": "Bagaimana jika hujan atau tempat tutup?",
+      "answer": "Admin akan menghubungi untuk menyesuaikan rute atau opsi indoor. Perubahan dibicarakan bersama sebelum perjalanan."
+    },
+    {
+      "question": "Apakah harga berubah saat akhir pekan?",
+      "answer": "Bisa berubah mengikuti tanggal, durasi, jumlah orang, rute, dan ketersediaan layanan atau penyedia. Harga akhir dikonfirmasi sebelum booking."
+    },
+    {
+      "question": "Bagaimana aturan pembayaran dan pembatalan?",
+      "answer": "Aturan pembayaran, perubahan tanggal, dan pembatalan disampaikan admin bersama rincian pesanan. Booking dikunci setelah Anda menyetujui aturan tersebut."
+    }
   ],
   "hero": {
     "title": "Jalan-jalan di Bandung, ada teman dan kenangan yang dibawa pulang.",
