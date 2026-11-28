@@ -1,6 +1,6 @@
 backend:
   name: turbo-github
-  turbo_site_id: 325098f4-32f2-4fd6-8445-b0e6ddbf5366
+  turbo_site_id: YOUR_DECAP_TURBO_SITE_ID
   branch: main
 site_url: https://studiosondre.github.io/bandungtemanjalan
 media_folder: images/uploads
@@ -63,6 +63,13 @@ collections:
               - { label: Nama area, name: title, widget: string }
               - { label: Label kecil, name: lead, widget: string }
               - { label: Foto area, name: image, widget: image }
+              - label: Galeri foto tambahan
+                name: gallery
+                widget: list
+                required: false
+                fields:
+                  - { label: Foto, name: image, widget: image }
+                  - { label: Keterangan foto (opsional), name: caption, widget: string, required: false }
               - label: Tempat dan aktivitas
                 name: items
                 widget: list
