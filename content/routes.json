@@ -19,10 +19,40 @@
       ]
     },
     {
+      "title": "Opera Courtyard Bandung",
+      "lead": "Eclectic restaurant",
+      "type": "kuliner",
+      "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
+    },
+    {
       "title": "Deli Bake House",
       "type": "kuliner",
       "lead": "Pastry",
       "image": "/bandungtemanjalan/images/uploads/images.jpg"
+    },
+    {
+      "title": "Roti Merak",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg",
+      "type": "kuliner",
+      "lead": "cafe"
+    },
+    {
+      "title": "Mr. Chew Kopitiam",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-1-.jpg",
+      "lead": "Coffeeshop"
+    },
+    {
+      "title": "Roti Macan",
+      "lead": "Coffee shop",
+      "type": "kafe",
+      "image": "/bandungtemanjalan/images/uploads/images-4-.jpg"
+    },
+    {
+      "title": "Gia's Grange",
+      "type": "kafe",
+      "lead": "Cafe",
+      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
     },
     {
       "type": "kota",
@@ -53,6 +83,12 @@
       ],
       "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
       "gallery": []
+    },
+    {
+      "title": "Bandung Cheesecuit",
+      "type": "kuliner",
+      "lead": "cafe",
+      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg"
     },
     {
       "type": "kuliner",
@@ -146,18 +182,6 @@
       "gallery": []
     },
     {
-      "title": "Roti Macan",
-      "lead": "Coffee shop",
-      "type": "kafe",
-      "image": "/bandungtemanjalan/images/uploads/images-4-.jpg"
-    },
-    {
-      "title": "Opera Courtyard Bandung",
-      "lead": "Eclectic restaurant",
-      "type": "kuliner",
-      "image": "/bandungtemanjalan/images/uploads/opera-courtyard-bandung-1-1.jpg"
-    },
-    {
       "title": "Warung Kopi Imah Babaturan",
       "type": "kafe",
       "lead": "Coffeeshop",
@@ -176,24 +200,6 @@
       "gallery": []
     },
     {
-      "title": "Roti Merak",
-      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg",
-      "type": "kuliner",
-      "lead": "cafe"
-    },
-    {
-      "title": "Mr. Chew Kopitiam",
-      "type": "kafe",
-      "image": "/bandungtemanjalan/images/uploads/images-1-.jpg",
-      "lead": "Coffeeshop"
-    },
-    {
-      "title": "Gia's Grange",
-      "type": "kafe",
-      "lead": "Cafe",
-      "image": "/bandungtemanjalan/images/uploads/unnamed-1-.webp"
-    },
-    {
       "type": "kuliner",
       "title": "RM Wangi Seruni · Cihapit",
       "lead": "Masakan rumahan · ayam serundeng",
@@ -204,12 +210,6 @@
       ],
       "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
       "gallery": []
-    },
-    {
-      "title": "Bandung Cheesecuit",
-      "type": "kuliner",
-      "lead": "cafe",
-      "image": "/bandungtemanjalan/images/uploads/images-5-.jpg"
     },
     {
       "type": "kuliner",
